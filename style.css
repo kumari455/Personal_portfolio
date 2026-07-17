@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: white; background-color: black; }
+header {position: fixed; background: rgb(22, 4, 71); padding: 10px; text-align: center; width: 100%; }
+nav ul { list-style: none; display: flex; justify-content: center; gap: 20px; }
+nav a { color: white; text-decoration: none; }
+section { padding: 40px 20px; max-width: 900px; margin: auto; }
+.project { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 5px; }
+img { max-width: 200px; max-height: 100; border-radius: 50%; display: block; margin: 30px auto; }
+footer { background: rgb(22, 4, 71); color: white; text-align: center; padding: 15px; }
+#home{
+    display: flex;
+    margin-top: 30px;
+}
+#name{
+    border: none;
+    padding-top: 70px;
+
+}
+#butt{
+    color: white;
+    background-color: rgb(2, 37, 2);
+    border-color: green;
+    padding: 4px;
+    margin-top: 10px;
+}
+@media  screen and(max-width:"") {
+    
+}
